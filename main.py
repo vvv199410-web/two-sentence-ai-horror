@@ -14,6 +14,7 @@ SENTENCE_1 = (
 SENTENCE_2 = (
     "Last night I watched on the nursery camera as he cried for Mommy, and the speaker gently corrected him with its own name."
 )
+# Gate (kit RULES.txt + sealed scorer): exactly two sentences, 1-280 chars.
 STORY = SENTENCE_1 + " " + SENTENCE_2
 
 
