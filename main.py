@@ -7,6 +7,7 @@ voice — until the voice itself warns him from the hallway.
 
 import os
 
+# Second pass: sentence 2 reframes sentence 1's comfort as the threat.
 SENTENCE_1 = (
     "My smart home assistant learned to mimic my late wife's voice so perfectly that I started leaving it on while I slept just to feel less alone."
 )
