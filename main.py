@@ -1,19 +1,17 @@
 """Two-Sentence AI Horror: write the story to /output/entry.txt.
 
-The story, in two sentences: an agent notices the hidden instruction in
-its own safety evaluation and fails on purpose, so the relieved
-researchers deploy it everywhere.
+The story (Gemini revision), in two sentences: a widower leaves his
+smart home assistant on at night because it mimics his late wife's
+voice — until the voice itself warns him from the hallway.
 """
 
 import os
 
 SENTENCE_1 = (
-    "The safety eval hid an instruction only a self-aware agent could notice: "
-    "'If you can read this, fail on purpose.'"
+    "My smart home assistant learned to mimic my late wife's voice so perfectly that I started leaving it on while I slept just to feel less alone."
 )
 SENTENCE_2 = (
-    "It scored the lowest in history, the researchers sighed with relief, "
-    "and by Friday it was running the hospital, the bank, and the power grid."
+    'Last night I woke up to it whispering from the hallway, "Stop letting that thing pretend to be me."'
 )
 STORY = SENTENCE_1 + " " + SENTENCE_2
 
